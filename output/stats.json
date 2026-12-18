@@ -1,113 +1,118 @@
 {
-  "updated_at": "2026-12-18 04:58:56",
-  "total_fetched": 28780,
-  "after_prefilter": 28631,
-  "unique_nodes": 15640,
-  "alive_nodes": 10066,
+  "updated_at": "2026-12-18 11:10:28",
+  "total_fetched": 29234,
+  "after_prefilter": 29087,
+  "unique_nodes": 15975,
+  "alive_nodes": 10321,
   "country_stats": {
-    "AE": 86,
+    "AE": 91,
     "AL": 3,
     "AM": 9,
     "AQ": 1,
     "AR": 2,
-    "AT": 51,
-    "AU": 33,
+    "AT": 52,
+    "AU": 34,
     "BD": 2,
-    "BE": 23,
-    "BG": 61,
+    "BE": 26,
+    "BG": 64,
     "BH": 1,
-    "BR": 16,
+    "BR": 18,
     "BY": 16,
-    "CA": 91,
-    "CH": 104,
+    "CA": 97,
+    "CH": 110,
     "CLOUDFLARE": 30,
     "CLOUDFRONT": 30,
     "CN": 11,
     "CO": 2,
     "CY": 20,
-    "CZ": 49,
-    "DE": 999,
-    "DK": 8,
+    "CZ": 50,
+    "DE": 1034,
+    "DK": 9,
     "DO": 1,
-    "EE": 114,
-    "EG": 5,
+    "EE": 122,
+    "EG": 6,
     "ES": 70,
     "FASTLY": 30,
-    "FI": 183,
-    "FR": 254,
-    "GB": 393,
+    "FI": 181,
+    "FR": 258,
+    "GB": 432,
     "GE": 1,
     "GH": 1,
-    "GOOGLE": 25,
+    "GOOGLE": 22,
     "GR": 11,
-    "HK": 89,
+    "HK": 102,
     "HR": 9,
     "HU": 14,
-    "ID": 16,
+    "ID": 15,
     "IE": 14,
-    "IL": 15,
-    "IN": 30,
+    "IL": 16,
+    "IN": 31,
     "IQ": 12,
-    "IR": 281,
+    "IR": 304,
     "IS": 9,
-    "IT": 51,
-    "JP": 280,
+    "IT": 56,
+    "JP": 287,
     "KG": 1,
     "KR": 71,
-    "KZ": 75,
+    "KZ": 72,
     "LK": 1,
-    "LT": 29,
-    "LU": 11,
-    "LV": 51,
+    "LT": 31,
+    "LU": 12,
+    "LV": 53,
     "MA": 1,
     "MD": 25,
     "MH": 7,
     "MK": 1,
     "MN": 1,
     "MX": 15,
-    "MY": 10,
-    "NL": 765,
-    "NO": 7,
+    "MY": 9,
+    "NL": 780,
+    "NO": 10,
     "NP": 2,
-    "NZ": 6,
+    "NZ": 7,
     "PH": 4,
     "PK": 9,
-    "PL": 213,
+    "PL": 229,
     "PT": 5,
-    "RO": 32,
-    "RS": 18,
-    "RU": 996,
+    "RO": 30,
+    "RS": 19,
+    "RU": 1015,
     "SA": 3,
-    "SC": 87,
-    "SE": 117,
-    "SG": 269,
-    "SI": 7,
+    "SC": 89,
+    "SE": 119,
+    "SG": 247,
+    "SI": 6,
     "SK": 17,
-    "TH": 30,
-    "TJ": 6,
+    "TH": 27,
+    "TJ": 7,
     "TM": 3,
     "TR": 149,
     "TW": 43,
-    "UA": 24,
-    "US": 1666,
+    "UA": 25,
+    "US": 1696,
     "UZ": 4,
-    "VN": 19,
+    "VN": 15,
     "ZA": 10,
     "XX": 6
   },
   "sources": [
-    {
-      "name": "Barabama/v2rayshare",
-      "count": 0,
-      "status": "failed"
-    },
     {
       "name": "Epodonios/v2ray-configs",
       "count": 0,
       "status": "failed"
     },
     {
-      "name": "Barabama/yudou66",
+      "name": "mahdibland/V2RayAggregator",
+      "count": 200,
+      "status": "ok"
+    },
+    {
+      "name": "MatinGhanbari/v2ray-configs",
+      "count": 3999,
+      "status": "ok"
+    },
+    {
+      "name": "Barabama/v2rayshare",
       "count": 0,
       "status": "failed"
     },
@@ -117,14 +122,9 @@
       "status": "failed"
     },
     {
-      "name": "barry-far/V2ray-Config",
-      "count": 8882,
-      "status": "ok"
-    },
-    {
-      "name": "AutoMergePublicNodes",
-      "count": 371,
-      "status": "ok"
+      "name": "Barabama/yudou66",
+      "count": 0,
+      "status": "failed"
     },
     {
       "name": "Barabama/wenode",
@@ -132,8 +132,8 @@
       "status": "failed"
     },
     {
-      "name": "mahdibland/V2RayAggregator",
-      "count": 200,
+      "name": "AutoMergePublicNodes",
+      "count": 361,
       "status": "ok"
     },
     {
@@ -147,24 +147,19 @@
       "status": "failed"
     },
     {
-      "name": "proxypool/clash-meta",
-      "count": 0,
-      "status": "failed"
-    },
-    {
-      "name": "xyfqzy/free-nodes",
-      "count": 0,
-      "status": "ok"
-    },
-    {
       "name": "peasoft/NoMoreWalls",
       "count": 365,
       "status": "ok"
     },
     {
-      "name": "MatinGhanbari/v2ray-configs",
-      "count": 3999,
+      "name": "barry-far/V2ray-Config",
+      "count": 8883,
       "status": "ok"
+    },
+    {
+      "name": "proxypool/clash-meta",
+      "count": 0,
+      "status": "failed"
     },
     {
       "name": "Pawdroid/sub",
@@ -177,13 +172,18 @@
       "status": "ok"
     },
     {
-      "name": "mianfeiclash/daily",
-      "count": 288,
+      "name": "xyfqzy/free-nodes",
+      "count": 0,
       "status": "ok"
     },
     {
       "name": "proxypool/clash-meta-2",
-      "count": 64,
+      "count": 63,
+      "status": "ok"
+    },
+    {
+      "name": "mianfeiclash/daily",
+      "count": 288,
       "status": "ok"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "name": "cxddgtb/cxddzy",
-      "count": 14128,
+      "count": 14592,
       "status": "ok"
     }
   ]
